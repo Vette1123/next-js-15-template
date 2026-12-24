@@ -12,7 +12,7 @@ export default function NotFound() {
       />
       <h1 className="mb-2 text-4xl font-bold">404 - Page Not Found</h1>
       <p className="mb-8 text-xl text-muted-foreground">
-        Oops! The page you're looking for doesn't exist.
+        Oops! The page you&apos;re looking for doesn&apos;t exist.
       </p>
       <Button asChild>
         <Link href="/">
